@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local configuration & secrets — never commit these
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
